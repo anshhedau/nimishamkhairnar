@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="226" viewBox="0 0 442 226" role="img" aria-label="Face Mask Detection CNN">
+  <rect x="0.75" y="0.75" width="440.5" height="224.5" rx="22" fill="#161617" stroke="#2e2e32" stroke-width="1"/>
+  <text x="28" y="40" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#8e8e93" letter-spacing="1.0">DATA SCIENCE · ELEWAYTE</text>
+
+  <circle cx="394" cy="48" r="20" fill="#2e191d"/>
+  <g transform="translate(380, 34)" fill="none" stroke="#ff6374" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.5 14 C6 8 10 6 14 6 C18 6 22 8 25.5 14 C22 20 18 22 14 22 C10 22 6 20 2.5 14 Z"/><circle cx="14" cy="14" r="3.6"/>
+  </g>
+
+  <text x="28" y="79" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="700" fill="#f5f5f7" letter-spacing="-0.5">Face Mask Detection CNN</text>
+  <text x="28" y="114" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#c7c7cc" letter-spacing="-0.08">Deep learning model trained on 10k+ images</text>
+  <text x="28" y="135" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#c7c7cc" letter-spacing="-0.08">with Keras &amp; TensorFlow for multi-face</text>
+  <text x="28" y="156" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#c7c7cc" letter-spacing="-0.08">localization and confidence scoring.</text>
+
+  <line x1="28" y1="176" x2="414" y2="176" stroke="#26262a" stroke-width="1"/>
+  <text x="28" y="201" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#8e8e93">Python · Keras · TensorFlow</text>
+  <text x="414" y="201" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#ff6374">90%+ ACC</text>
+</svg>
