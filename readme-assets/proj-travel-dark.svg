@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="226" viewBox="0 0 442 226" role="img" aria-label="Traveling Website (DBMS)">
+  <rect x="0.75" y="0.75" width="440.5" height="224.5" rx="22" fill="#161617" stroke="#2e2e32" stroke-width="1"/>
+  <text x="28" y="40" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#8e8e93" letter-spacing="1.0">DBMS · FULL-STACK WEB</text>
+
+  <circle cx="394" cy="48" r="20" fill="#2e191d"/>
+  <g transform="translate(380, 34)" fill="none" stroke="#ff6374" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 14 L18 14 L12 4 H9.5 L12.5 14 H7 L5 11 H3 L4.5 14 L3 17 H5 L7 14 H12.5 L9.5 24 H12 L18 14"/>
+  </g>
+
+  <text x="28" y="79" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="21.2" font-weight="700" fill="#f5f5f7" letter-spacing="-0.5">Traveling Website (DBMS)</text>
+  <text x="28" y="114" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#c7c7cc" letter-spacing="-0.08">Database-backed travel website managing</text>
+  <text x="28" y="135" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#c7c7cc" letter-spacing="-0.08">destinations, itineraries, bookings, and</text>
+  <text x="28" y="156" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#c7c7cc" letter-spacing="-0.08">structured relational query workflows.</text>
+
+  <line x1="28" y1="176" x2="414" y2="176" stroke="#26262a" stroke-width="1"/>
+  <text x="28" y="201" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#8e8e93">SQL · DBMS · Web Stack</text>
+  <text x="414" y="201" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="600" fill="#ff6374">DBMS PROJ</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" role="img" aria-label="Featured Project: Double Auction — Live sealed-bid trading market">
+  <rect x="0.75" y="0.75" width="898.5" height="270.5" rx="22" fill="#161617" stroke="#ff6374" stroke-opacity="0.55" stroke-width="1.3"/>
+
+  <!-- Left accent vertical bar inside margin -->
+  <rect x="36" y="34" width="128" height="22" rx="11" fill="#2e191d" stroke="#ff6374" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="49" cy="45" r="3.2" fill="#ff6374"/>
+  <text x="60" y="48.5" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.2" font-weight="700" fill="#ff6374" letter-spacing="0.8">FLAGSHIP · LIVE</text>
+
+  <text x="176" y="49" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#8e8e93" letter-spacing="0.9">FINTECH · MARKET MICROSTRUCTURE</text>
+
+  <text x="36" y="96" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f5f5f7" letter-spacing="-1.0">Double Auction</text>
+
+  <text x="36" y="128" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="14" fill="#c7c7cc">A live sealed-bid double auction trading app built for a room of traders.</text>
+  <text x="36" y="149" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="14" fill="#c7c7cc">Participants submit buy or sell orders at a rupee price across 5-minute</text>
+  <text x="36" y="170" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="14" fill="#c7c7cc">rounds; when the book closes, every trade clears at one uniform price.</text>
+
+  <!-- Subtle feature chips -->
+  <g font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600">
+    <rect x="36" y="192" width="96" height="24" rx="7" fill="#1c1c1e" stroke="#2e2e32" stroke-width="1"/>
+    <text x="84" y="207.5" text-anchor="middle" fill="#c7c7cc">Order Book</text>
+
+    <rect x="140" y="192" width="106" height="24" rx="7" fill="#1c1c1e" stroke="#2e2e32" stroke-width="1"/>
+    <text x="193" y="207.5" text-anchor="middle" fill="#c7c7cc">Price Ladder</text>
+
+    <rect x="254" y="192" width="118" height="24" rx="7" fill="#1c1c1e" stroke="#2e2e32" stroke-width="1"/>
+    <text x="313" y="207.5" text-anchor="middle" fill="#c7c7cc">Clearing Price</text>
+  </g>
+
+  <!-- CTA pill -->
+  <rect x="36" y="228" width="234" height="26" rx="8" fill="#c82337"/>
+  <text x="153" y="245" text-anchor="middle" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#ffffff">nimisha-auction.vercel.app  ↗</text>
+
+  <!-- Right Panel: Supply & Demand Step Chart (inspired by the app's real mark!) -->
+  <rect x="536" y="28" width="328" height="216" rx="18" fill="#1c1c1e" stroke="#2e2e32" stroke-width="1"/>
+  <text x="558" y="53" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="600" fill="#8e8e93" letter-spacing="1.1">ORDER BOOK · CLEARING</text>
+  <text x="842" y="53" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9.2" fill="#ff6374">5:00 ROUND</text>
+
+  <!-- Faint gridlines -->
+  <g stroke="#26262a" stroke-width="1" stroke-dasharray="3 4">
+    <line x1="564" y1="78" x2="840" y2="78"/>
+    <line x1="564" y1="112" x2="840" y2="112"/>
+    <line x1="564" y1="146" x2="840" y2="146"/>
+    <line x1="564" y1="180" x2="840" y2="180"/>
+  </g>
+  <!-- Equilibrium crosshairs -->
+  <line x1="564" y1="129" x2="702" y2="129" stroke="#ffe45c" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="702" y1="129" x2="702" y2="196" stroke="#ffe45c" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- Axis -->
+  <line x1="564" y1="196" x2="840" y2="196" stroke="#2e2e32" stroke-width="1.2"/>
+  <line x1="564" y1="70" x2="564" y2="196" stroke="#2e2e32" stroke-width="1.2"/>
+
+  <!-- Demand step curve (blue descending) -->
+  <path d="M576,78 H618 V99 H660 V129 H702 V157 H748 V178 H796 V189 H830"
+        fill="none" stroke="#7097ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Supply step curve (coral ascending) -->
+  <path d="M576,186 H618 V171 H660 V149 H702 V129 H748 V106 H796 V86 H830"
+        fill="none" stroke="#ff7a4d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Uniform Clearing Price dot -->
+  <circle cx="702" cy="129" r="11" fill="#ffe45c" fill-opacity="0.22"/>
+  <circle cx="702" cy="129" r="5.5" fill="#ffe45c" stroke="#1c1c1e" stroke-width="2"/>
+
+  <!-- Callout label in wide-open sky above clearing dot -->
+  <line x1="702" y1="92" x2="702" y2="117" stroke="#ffe45c" stroke-opacity="0.7" stroke-width="1"/>
+  <rect x="652" y="71" width="100" height="21" rx="6" fill="#161617" stroke="#2e2e32" stroke-width="0.9"/>
+  <text x="702" y="84.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="8.6" font-weight="600" fill="#f5f5f7">Uniform Price</text>
+
+  <!-- Legend -->
+  <g font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600">
+    <circle cx="572" cy="220" r="3.5" fill="#7097ff"/>
+    <text x="581" y="223" fill="#c7c7cc">Demand (Buy)</text>
+    <circle cx="678" cy="220" r="3.5" fill="#ff7a4d"/>
+    <text x="687" y="223" fill="#c7c7cc">Supply (Sell)</text>
+    <circle cx="786" cy="220" r="3.5" fill="#ffe45c"/>
+    <text x="795" y="223" fill="#c7c7cc">Clear</text>
+  </g>
+</svg>
