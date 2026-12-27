@@ -425,30 +425,66 @@ def project_card_svg(t: dict, category: str, title: str, lines: list[str], stack
 
 
 # ---------------------------------------------------------------------------
-# 7. EDUCATION (900 x 264)
+# 7. EDUCATION (900 x 356) — Complete 5-row academic journey
 # ---------------------------------------------------------------------------
 def education_svg(t: dict) -> str:
     rows_data = [
-        ("University of Bristol, MEC", "MSc Fintech with Data Science", "2027", "Pursuing", True),
-        ("D Y Patil International University, Pune", "B.Tech, CSE (AI & ML Specialization)", "2026", "6.64 / 10 · Top in Final Year", False),
-        ("Seva Sadan’s RKT College, Mumbai", "Higher Secondary Certificate (HSC)", "2022", "60 / 100 · Highest in IT", False),
-        ("Fatima High School, Mumbai", "Senior Secondary Examination (SSC)", "2020", "88.20 / 100 · Top in Olympiads", False),
+        (
+            "University of Bristol, UK — Mumbai Enterprise Campus",
+            "MSc in Fintech with Data Science · Engineering-led STEM Master’s Degree",
+            "2027",
+            "Pursuing",
+            True,
+        ),
+        (
+            "D Y Patil International University, Pune",
+            "B.Tech, Computer Science & Engineering (AI & ML Specialization)",
+            "2026",
+            "6.64 / 10 · Top in Final Year",
+            False,
+        ),
+        (
+            "Seva Sadan’s Ramchand Kimatram Talreja College of Arts, Science & Commerce",
+            "Higher Secondary Certificate (HSC) · Affiliated to University of Mumbai",
+            "2022",
+            "60 / 100 · Highest in IT",
+            False,
+        ),
+        (
+            "Fatima High School (Convent), Mumbai",
+            "Secondary School Examination (SSC)",
+            "2020",
+            "88.20 / 100 · Top in Olympiads",
+            False,
+        ),
+        (
+            "Sister Nivedita English School",
+            "Early Education · Nursery",
+            "Nursery",
+            "Foundation Years",
+            False,
+        ),
     ]
     rows = []
     for i, (inst, deg, yr, meta, active) in enumerate(rows_data):
-        y = 54 + i * 56
+        y = 52 + i * 62
         dot_col = t["accent"] if active else t["ink_tertiary"]
-        sep = f'<line x1="36" y1="{y + 28}" x2="864" y2="{y + 28}" stroke="{t["rule_soft"]}" stroke-width="1"/>' if i < len(rows_data) - 1 else ""
+        sep = (
+            f'<line x1="36" y1="{y + 32}" x2="864" y2="{y + 32}" stroke="{t["rule_soft"]}" stroke-width="1"/>'
+            if i < len(rows_data) - 1 else ""
+        )
+        # Slightly smaller font only for the longest official college name so it clears the right year with generous air
+        inst_size = "13.8" if len(inst) > 60 else "15.2"
         rows.append(
             f'<circle cx="42" cy="{y - 4}" r="3.8" fill="{dot_col}"/>'
-            f'<text x="60" y="{y}" font-family="{FONT_DISPLAY}" font-size="15.5" font-weight="700" fill="{t["ink"]}" letter-spacing="-0.25">{esc(inst)}</text>'
-            f'<text x="60" y="{y + 18}" font-family="{FONT_TEXT}" font-size="12.5" fill="{t["ink_secondary"]}">{esc(deg)}</text>'
+            f'<text x="60" y="{y}" font-family="{FONT_DISPLAY}" font-size="{inst_size}" font-weight="700" fill="{t["ink"]}" letter-spacing="-0.25">{esc(inst)}</text>'
+            f'<text x="60" y="{y + 19}" font-family="{FONT_TEXT}" font-size="12.1" fill="{t["ink_secondary"]}">{esc(deg)}</text>'
             f'<text x="864" y="{y}" text-anchor="end" font-family="{FONT_MONO}" font-size="11.2" font-weight="600" fill="{t["accent"] if active else t["ink_tertiary"]}">{esc(yr)}</text>'
-            f'<text x="864" y="{y + 18}" text-anchor="end" font-family="{FONT_TEXT}" font-size="12" fill="{t["ink_tertiary"]}">{esc(meta)}</text>'
+            f'<text x="864" y="{y + 19}" text-anchor="end" font-family="{FONT_TEXT}" font-size="11.8" fill="{t["ink_tertiary"]}">{esc(meta)}</text>'
             f'{sep}'
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-label="Education">
-  <rect x="0.75" y="0.75" width="898.5" height="262.5" rx="22" fill="{t['surface']}" stroke="{t['rule']}" stroke-width="1"/>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="346" viewBox="0 0 900 346" role="img" aria-label="Education">
+  <rect x="0.75" y="0.75" width="898.5" height="344.5" rx="22" fill="{t['surface']}" stroke="{t['rule']}" stroke-width="1"/>
   {''.join(rows)}
 </svg>"""
 
