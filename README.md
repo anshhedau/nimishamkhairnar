@@ -77,7 +77,7 @@
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="readme-assets/proj-company-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="readme-assets/proj-company-light.svg" /><img alt="Company Website — Responsive multi-section company website." src="readme-assets/proj-company-light.svg" width="49.2%" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="readme-assets/proj-capstone-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="readme-assets/proj-capstone-light.svg" /><img alt="Capstone & AI Research — 10 CGPA across 4/4 subjects in 8th semester at DYPIU." src="readme-assets/proj-capstone-light.svg" width="49.2%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="readme-assets/proj-company-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="readme-assets/proj-company-light.svg" /><img alt="Company Website — Responsive multi-section company website." src="readme-assets/proj-company-light.svg" width="49.2%" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="readme-assets/proj-capstone-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="readme-assets/proj-capstone-light.svg" /><img alt="Capstone & AI Research — Top performer across 4/4 subjects in 8th semester at DYPIU." src="readme-assets/proj-capstone-light.svg" width="49.2%" /></picture>
 </p>
 
 <!-- EDUCATION -->
@@ -86,7 +86,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme-assets/education-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="readme-assets/education-light.svg" />
-  <img alt="Education: University of Bristol, UK — Mumbai Enterprise Campus (MSc in Fintech with Data Science, Engineering-led STEM Master's Degree, 2027), D Y Patil International University, Pune (B.Tech CSE AI & ML, 2026), Seva Sadan's Ramchand Kimatram Talreja College of Arts, Science & Commerce, University of Mumbai (HSC, 2022), Fatima High School (Convent), Mumbai (SSC, 2020), and Sister Nivedita English School (Nursery)." src="readme-assets/education-light.svg" width="100%" />
+  <img alt="Education: University of Bristol, UK (Mumbai Enterprise Campus) — MSc in Fintech with Data Science, Engineering-led MSc (Master's in Engineering), D Y Patil International University, Pune (B.Tech CSE, AI & ML Graduate), Seva Sadan's R. K. Talreja College of Arts, Science & Commerce (HSC, permanently affiliated to University of Mumbai), Fatima High School & Junior College (Convent), Mumbai (up to SSC), and Sister Nivedita English School, Mumbai (Nursery, 1 year)." src="readme-assets/education-light.svg" width="100%" />
 </picture>
 
 <!-- ACHIEVEMENTS & LEADERSHIP -->
@@ -105,8 +105,8 @@
   <summary><sub>Plain-text resume &amp; MSc updates log</sub></summary>
   <br />
   <p><b>Flagship Project</b> — <a href="https://nimisha-auction.vercel.app">Double Auction</a>: Live sealed-bid double auction trading app with 5-minute rounds, order book ladder, and uniform clearing price.</p>
-  <p><b>All Projects</b> — AI Fake News Detection (Final Year Project) · Face Mask Detection CNN (Elewayte, 10k+ dataset, 90%+) · Oracle AWR Analyzer &amp; ETL (TechBerry, 90%+) · Disease Detection System · Smart Blind Shoe (ESP-32, 91% @ 2m) · Train Accident Prevention Prototype · Women Safety Application (SIP Hackathon Top 10/100+) · Smart Home Simulation (ESP-32 IoT) · Traveling Website (DBMS) · System Software Linux Project · Company Website · Capstone &amp; AI Research (10.0 CGPA)</p>
-  <p><b>Education</b> — University of Bristol, UK — Mumbai Enterprise Campus (MSc in Fintech with Data Science, Engineering-led STEM Master’s Degree, 2027, Pursuing) · D Y Patil International University, Pune (B.Tech CSE AI &amp; ML, 2026, 6.64/10, Top in Final Year) · Seva Sadan’s Ramchand Kimatram Talreja College of Arts, Science &amp; Commerce, University of Mumbai (HSC, 2022, 60/100, Highest in IT) · Fatima High School (Convent), Mumbai (SSC, 2020, 88.20/100, Top in Olympiads) · Sister Nivedita English School (Nursery)</p>
+  <p><b>All Projects</b> — AI Fake News Detection (Final Year Project) · Face Mask Detection CNN (Elewayte, 10k+ dataset, 90%+) · Oracle AWR Analyzer &amp; ETL (TechBerry, 90%+) · Disease Detection System · Smart Blind Shoe (ESP-32, 91% @ 2m) · Train Accident Prevention Prototype · Women Safety Application (SIP Hackathon Top 10/100+) · Smart Home Simulation (ESP-32 IoT) · Traveling Website (DBMS) · System Software Linux Project · Company Website · Capstone &amp; AI Research (Top Performer, 4/4 Subjects)</p>
+  <p><b>Education</b> — University of Bristol, UK (Mumbai Enterprise Campus): MSc in Fintech with Data Science · Engineering-led MSc (Master’s in Engineering), 2027 (Pursuing) · D Y Patil International University, Pune: B.Tech CSE (Specialization: AI &amp; ML), Graduate (2026) · Seva Sadan’s R. K. Talreja College of Arts, Science &amp; Commerce, Mumbai: HSC, permanently affiliated to University of Mumbai (2022) · Fatima High School &amp; Junior College (Convent), Mumbai: Up to SSC (2020) · Sister Nivedita English School, Mumbai: Nursery (1 year)</p>
   <p><b>Languages</b> — English · German</p>
   <p><b>Connect</b> — <a href="https://www.linkedin.com/in/nimishakhairnar">linkedin.com/in/nimishakhairnar</a></p>
   <p><b>How to add future MSc &amp; hackathon projects:</b> See <a href="HOW_TO_UPDATE.md">HOW_TO_UPDATE.md</a>.</p>

@@ -109,7 +109,7 @@ def hero_svg(t: dict) -> str:
     kpis = [
         ("90%+", "Accuracy & Gain", 36),
         ("12+", "Projects Built", 168),
-        ("10.0", "8th Sem CGPA", 294),
+        ("Top 10", "SIP Hackathon", 294),
         ("3K+", "Event Reach", 418),
     ]
     kpi_xml = []
@@ -430,38 +430,38 @@ def project_card_svg(t: dict, category: str, title: str, lines: list[str], stack
 def education_svg(t: dict) -> str:
     rows_data = [
         (
-            "University of Bristol, UK — Mumbai Enterprise Campus",
-            "MSc in Fintech with Data Science · Engineering-led STEM Master’s Degree",
+            "University of Bristol, UK (Mumbai Enterprise Campus)",
+            "MSc in Fintech with Data Science · Engineering-led MSc (Master’s in Engineering)",
             "2027",
             "Pursuing",
             True,
         ),
         (
             "D Y Patil International University, Pune",
-            "B.Tech, Computer Science & Engineering (AI & ML Specialization)",
+            "B.Tech CSE (Specialization: AI & ML) · Graduate",
             "2026",
-            "6.64 / 10 · Top in Final Year",
+            "Pune",
             False,
         ),
         (
-            "Seva Sadan’s Ramchand Kimatram Talreja College of Arts, Science & Commerce",
-            "Higher Secondary Certificate (HSC) · Affiliated to University of Mumbai",
+            "Seva Sadan’s R. K. Talreja College of Arts, Science & Commerce",
+            "HSC · Permanently affiliated to University of Mumbai",
             "2022",
-            "60 / 100 · Highest in IT",
+            "Mumbai",
             False,
         ),
         (
-            "Fatima High School (Convent), Mumbai",
-            "Secondary School Examination (SSC)",
+            "Fatima High School & Junior College (Convent), Mumbai",
+            "Up to SSC",
             "2020",
-            "88.20 / 100 · Top in Olympiads",
+            "Mumbai",
             False,
         ),
         (
-            "Sister Nivedita English School",
-            "Early Education · Nursery",
-            "Nursery",
-            "Foundation Years",
+            "Sister Nivedita English School, Mumbai",
+            "Nursery (1 year)",
+            "Mumbai",
+            "Early Schooling",
             False,
         ),
     ]
@@ -496,7 +496,7 @@ def leadership_svg(t: dict) -> str:
     achievements = [
         ("SIP National Hackathon (All India)", "Top 10 of 100+ campus teams — Women Safety App", "2024"),
         ("Industrial Letter of Recommendation", "Awarded to 1 of 10 interns for exemplary work", "2025–26"),
-        ("8th Semester Research Excellence", "10 CGPA in 4/4 Capstone & research subjects", "2025"),
+        ("8th Semester Research Excellence", "Top performer in 4/4 Capstone & research subjects", "2025"),
         ("IIT Bombay AI Workshop", "Hands-on foundations in Artificial Intelligence", "2025"),
         ("University Athletics", "Volleyball & Handball college representative", "2025"),
     ]
@@ -609,10 +609,10 @@ PROJECTS = [
         "layout structure, and accessible navigation.",
     ], "HTML · CSS · JavaScript", "WEB SITE", GLYPHS["globe"]),
     ("proj-capstone", "RESEARCH · 8TH SEM 2025", "Capstone & AI Research", [
-        "Exceptional final-year research and capstone",
-        "work at DYPIU (AI & ML specialization) with",
-        "perfect 10 CGPA across 4/4 subjects.",
-    ], "AI/ML · Research · Capstone", "10.0 CGPA", GLYPHS["award"]),
+        "Final-year research and capstone work at",
+        "DYPIU (AI & ML specialization) recognized",
+        "as top performer across 4/4 subjects.",
+    ], "AI/ML · Research · Capstone", "TOP PERF.", GLYPHS["award"]),
 ]
 
 
